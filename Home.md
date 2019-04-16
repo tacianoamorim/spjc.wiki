@@ -26,3 +26,5 @@ informações. Como também, diminuindo a quantidade de documentação física a
 ## Fonte de informações:
 * Cartilha: http://www.tjpe.jus.br/documents/60815/0/cartilhacivel.pdf/df44f717-4277-4fb5-b4bc-5305b8c3a35c
 * Como funciona: http://www.tjpe.jus.br/web/juizados-especiais/jeciveis
+* JEC - FLUXOS: http://www.tjpe.jus.br/web/processo-judicial-eletronico/manuais-e-orientacoes/fluxos-processuais/jec
+
